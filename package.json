@@ -1,0 +1,23 @@
+{
+  "name": "basic-figma-rest-api",
+  "version": "1.0.0",
+  "description": "A Node.js script that fetches the 10 most recently modified files from your Figma team using the Figma REST API.",
+  "main": "api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iosif-gogolos/basic-figma-rest-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/iosif-gogolos/basic-figma-rest-api/issues"
+  },
+  "homepage": "https://github.com/iosif-gogolos/basic-figma-rest-api#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
