@@ -13,7 +13,7 @@ A Node.js script that fetches the 10 most recently modified files from your Figm
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/iosif-gogolos/basic-figma-rest-api.git
 cd basic-figma-rest-api
 ```
 
